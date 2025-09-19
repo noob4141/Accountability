@@ -1,0 +1,95 @@
+1. Overview:
+  name: dataset
+  version: N/A
+  size: !!python/tuple
+  - 200
+  - 9
+  type: CSV
+  domain: TBD (manual entry)
+2. Motivation & Intended Use:
+  intended_use: TBD (manual entry)
+  not_intended_for: TBD (manual entry)
+3. Provenance:
+  source: TBD (manual entry)
+  collection_method: TBD
+  labeling: TBD
+  git_commit: N/A
+4. Dataset Composition:
+  features:
+  - id
+  - name
+  - gender
+  - race
+  - age
+  - email
+  - income
+  - credit_score
+  - loan_approved
+  records: 200
+  example_rows:
+  - id: 1
+    name: Allison Hill
+    gender: Other
+    race: Asian
+    age: 19
+    email: donaldgarcia@example.net
+    income: 116401.56
+    credit_score: 550
+    loan_approved: 0
+  - id: 2
+    name: Angie Henderson
+    gender: Male
+    race: Black
+    age: 65
+    email: davisjesse@example.net
+    income: 33324.37
+    credit_score: 389
+    loan_approved: 0
+  - id: 3
+    name: Cristian Santos
+    gender: Other
+    race: Hispanic
+    age: 20
+    email: lrobinson@example.com
+    income: 23873.64
+    credit_score: 523
+    loan_approved: 0
+5. Data Quality:
+  missing_values:
+    id: 0
+    name: 0
+    gender: 0
+    race: 0
+    age: 0
+    email: 0
+    income: 0
+    credit_score: 0
+    loan_approved: 0
+  duplicates: 0
+  validation_summary: null
+6. Sensitive Attributes & Risks:
+  detected_sensitive_cols:
+  - gender
+  - race
+  - age
+  bias_risk_notes: TBD (manual entry)
+7. Ethical Considerations:
+  limitations: TBD (manual entry)
+  misuse: TBD (manual entry)
+8. Distribution & Access:
+  license: TBD (manual entry)
+  usage_restrictions: TBD (manual entry)
+  storage_location: C:\Work\Responsible_AI\data\dataset.csv
+9. Validation & Quality Checks:
+  validation_status: true
+  errors_detected: 0
+10. Benchmarking:
+  baseline_dataset_version: TBD (manual entry)
+  comparison_notes: TBD
+11. Performance Tests:
+  schema_validation: passed
+  range_checks: included in Pandera schema
+12. Accountability/Traceability:
+  tracked_by: Git + DVC
+  last_commit: N/A
+  generated_on: '2025-09-19 14:03:36.439434'

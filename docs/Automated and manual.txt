@@ -1,0 +1,11 @@
+Automated and manual
+Theme	What it Captures	Automatable via MLOps?	How
+1. Overview	Name, version, size, type, domain	✅	Auto from dataset registry (DVC, MLflow, Data Catalog).
+2. Motivation & Intended Use	Why dataset exists, intended vs not intended use	❌ (manual)	Documented manually; MLOps stores it with version metadata.
+3. Provenance	Source, collection, labeling	⚖️ Partial	Data lineage tools (Data Catalog, Great Expectations) log source pipelines.
+4. Dataset Composition	Features, target labels, record counts	✅	Auto via Pandas/Schema introspection.
+5. Data Quality	Missing values, duplicates, ranges	✅	Automated profiling (Great Expectations, Pandera, Deequ).
+6. Sensitive Attributes & Risks	Demographics, bias-prone fields	⚖️ Partial	Auto-detect sensitive cols (Gender, Race, Age) + fairness audit tools (Fairlearn, AIF360).
+7. Ethical Considerations	Limitations, misuse, human-in-loop	❌	Needs human/manual description; MLOps stores it for traceability.
+8. Distribution & Access	License, usage restrictions, storage	⚖️ Partial	MLOps artifact registry (MLflow, DVC, Azure ML) tracks access policies.
+9. Validation & Quality Checks	Benchmarking, performance tests	✅	Auto-run validation pipelines with unit tests + drift detection.//yesterday you gave me for accountability what are the different themes and which i can implement manually and automaticaly using mlpos  
